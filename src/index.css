@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.container {
+  max-width: 1640px;
+  margin: 0 auto;
+  padding: 20px 0;
+  font-family: "Barlow", sans-serif;
+}
+
+body {
+  background-color: #191919FF;
+  transition: all 0.3s ease;
+}
